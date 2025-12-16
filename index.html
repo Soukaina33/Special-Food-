@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Jardin | Today's Special</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="paper-effect">
+                    <h1 class="hero-title">Today’s Special – Food Menu</h1>
+                    <p class="hero-subtitle">Crafted with passion, served with excellence</p>
+                </div>
+                <div class="leaf-decoration">
+                    <i class="fas fa-leaf"></i>
+                    <i class="fas fa-seedling"></i>
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <a href="#menu" class="scroll-down">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Course Section -->
+    <section class="section menu-section" id="menu">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Main Course</h2>
+                <div class="section-divider">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <p class="section-subtitle">Fresh ingredients, masterful techniques</p>
+            </div>
+            <div class="menu-grid">
+                <!-- Items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Drinks Section -->
+    <section class="section drinks-section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Drinks & Beverages</h2>
+                <div class="section-divider">
+                    <i class="fas fa-glass-cheers"></i>
+                </div>
+                <p class="section-subtitle">Refreshing complements to your meal</p>
+            </div>
+            <div class="menu-grid drinks-grid">
+                <!-- Items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Our Creations</h2>
+                <div class="section-divider">
+                    <i class="fas fa-camera"></i>
+                </div>
+                <p class="section-subtitle">A feast for the eyes and palate</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item zoom-in">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="gallery-overlay">
+                        <p>Roasted Chicken</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-in">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1476124369491-e7addf5db371?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="gallery-overlay">
+                        <p>Alfredo Pasta</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-in">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1467003909585-2f8a72700288?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="gallery-overlay">
+                        <p>Grilled Seabass</p>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-in">
+                    <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1516684732162-798a0062be99?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="gallery-overlay">
+                        <p>Lemonade</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & CTA -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2 class="footer-title">Le Jardin</h2>
+                    <p class="footer-tagline">Where every meal tells a story</p>
+                </div>
+                <div class="footer-info">
+                    <p><i class="fas fa-clock"></i> Open daily: 11:00 AM - 11:00 PM</p>
+                    <p><i class="fas fa-phone"></i> +212 6 12 34 56 78</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Culinary Street, Marrakech</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Le Jardin Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+        <button class="cta-button" id="orderButton">
+            <i class="fas fa-shopping-cart"></i> Order Now
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
